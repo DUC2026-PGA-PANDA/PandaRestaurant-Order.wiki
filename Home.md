@@ -3,7 +3,7 @@
 Welcome to the official project documentation for our Telegram Bot solution. This bot is developed as part of the Software Project Development course (2026).
 
 ## 🚀 Quick Links
-* **Live Bot:** [t.me/YourBotHandle](https://t.me/YourBotHandle)
+* **Live Bot:** [t.me/YourBotHandle](https://t.me/PandaRestaurantOrder_Bot)
 * **Project Board:** [Link to GitHub Project]
 * **Team Organization:** [Link to GitHub Org]
 
