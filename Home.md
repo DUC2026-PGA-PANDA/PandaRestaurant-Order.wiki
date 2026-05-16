@@ -5,7 +5,7 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 ## 🚀 Quick Links
 * **Live Bot:** (https://t.me/PandaRestaurantOrder_Bot)
 * **Project Board:** [https://github.com/orgs/DUC2026-PGA-PANDA/projects/1]
-* **Team Organization:** [[Link to GitHub Org](https://github.com/DUC2026-PGA-PANDA/PandaRestaurant-Order/wiki)]
+* **Team Organization:** [[[Link to GitHub Org](https://github.com/DUC2026-PGA-PANDA/PandaRestaurant-Order/wiki)](https://github.com/DUC2026-PGA-PANDA/PandaRestaurant-Order/wiki)]
 
 ## 📋 Project Summary
 * ** Selected Scenario: Telegram Bot for Restaurant Ordering System
