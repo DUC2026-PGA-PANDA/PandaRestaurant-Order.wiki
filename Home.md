@@ -8,13 +8,16 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 * **Team Organization:** [Link to GitHub Org]
 
 ## 📋 Project Summary
-* **Selected Scenario:** [Insert Scenario Name, e.g., Bakong-Integrated Micro-Vendor]
-* **Mission:** To solve [Main Problem] for [Target SME] using automated Telegram workflows.
-* **Tech Stack:** [Language] + [Database] + [Hosting Provider]
+* ** Selected Scenario: Telegram Bot for Restaurant Ordering System
+* ** Mission: To solve inefficient manual order taking and tracking for small to medium restaurants using automated Telegram workflows, reducing order          errors and improving customer experience.
+** Tech Stack: Python + python-telegram-bot + SQLite / PostgreSQL + Render / Railway
 
 ## 👥 The Team
 | Name | Role | Primary Responsibility |
-| :--- | :--- | :--- |
-| Student A | Project Manager | Planning, Wiki, and Issues |
+Mengly | Project Manager | Planning, Wiki, and Issues
+Roth | Lead Developer | Bot Logic and API Integration
+Net | Lead Developer | Bot Logic and API Integration
+Phros | QA / Tester | Bug Hunting and User Feedback
+Chanrey | QA / Tester | Bug Hunting and User Feedback| Student A | Project Manager | Planning, Wiki, and Issues |
 | Student B | Lead Developer | Bot Logic and API Integration |
 | Student C | QA / Tester | Bug Hunting and User Feedback |
