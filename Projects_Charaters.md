@@ -1,26 +1,39 @@
-# Project Charter (Revised Week 5)
+Project Charter (Revised Week 5)
+1. Problem Statement
+Restaurants lose ~15% of orders due to manual errors (wrong items, lost tickets) from phone/paper orders. A Telegram bot eliminates errors, provides real-time tracking, and requires zero installation for customers.
 
-## 1. Problem Statement
-Describe the specific "pain point" your chosen SME faces. Why do they need a Telegram bot instead of a website or app?
+2. Project Objectives (SMART)
+Criterion	Objective
+Specific	Telegram bot for menu browsing, cart, ordering, and staff notifications
+Measurable	10 concurrent users, <5s response, >95% order accuracy
+Achievable	Yes – 5 members, 7 weeks, Python + Telegram API
+Relevant	Directly solves restaurant's manual order problem
+Time-bound	Complete by Week 12 (April 24, 2026)
+3. Scope Boundaries
+✅ In-Scope	❌ Out-of-Scope
+User registration (/start)	Credit card / Bakong payment
+Menu browsing (4 categories)	Multi-language (Khmer)
+Cart management	GPS delivery tracking
+Order placement & tracking	Loyalty points / discounts
+Staff notifications	Mobile app or web dashboard
+Admin menu management	Table reservation
+Basic sales report (CSV)	SMS/Email notifications
+4. Technical Constraints
+Constraint	Detail
+Budget	$0 (free tiers: Railway, Imgur, PostgreSQL)
+Platform	Telegram Bot API + python-telegram-bot v20
+Database	SQLite (dev) / PostgreSQL (prod)
+Language	Python 3.11+
+Concurrency	10+ simultaneous users
+Response Time	< 2 seconds per command
+Staff Access	Hardcoded Telegram IDs in .env
+5. Success Criteria
+✅ All 10 in-scope features working
 
-## 2. Project Objectives (SMART)
-* **Specific:** What exactly will the bot do?
-* **Measurable:** How will we know it works? (e.g., handles 10 concurrent users).
-* **Achievable:** Can we build this in 7 remaining weeks?
-* **Relevant:** Does it solve the SME's actual problem?
-* **Time-bound:** Completion by Week 12.
+✅ UAT passes with real restaurant staff
 
-## 3. Scope Boundaries
-### In-Scope (Features we WILL build)
-* Feature 1 (e.g., User Registration)
-* Feature 2 (e.g., Product Catalog)
-* Feature 3 (e.g., Payment Notification)
+✅ Order accuracy > 95%
 
-### Out-of-Scope (Features we will NOT build)
-* Feature A (e.g., Credit Card Processing)
-* Feature B (e.g., Multi-language support)
+✅ Bot live on Railway
 
-## 4. Technical Constraints
-* **Budget:** Less than $5,000.
-* **Platform:** Telegram Bot API.
-* **Database:** Must support persistence for user sessions.
+Team: Mengly (PM), Roth & Net (Devs), Phros & Chanrey (QA)
