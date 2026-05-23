@@ -1,3 +1,4 @@
+### Sofwawre Requirments Specification (SRS)
 # Interview Data
 
 **Date:** May 23rd, 2026
@@ -167,6 +168,8 @@
 
 ## Summary Count
 
+### 1. Summary by Persona
+
 | Persona | Sub-Persona | Number of Features |
 |---------|-------------|--------------------|
 | **Buyer** | Customer | 12 |
@@ -177,6 +180,148 @@
 | **Total** | | **52** |
 
 ---
+
+### 2. Summary by Priority Level
+
+| Priority | Number of Features | Percentage |
+|----------|-------------------|-------------|
+| **P0 (Must Have - Phase 1)** | 18 | 34.6% |
+| **P1 (Should Have - Phase 2)** | 22 | 42.3% |
+| **P2 (Nice to Have - Phase 3)** | 12 | 23.1% |
+| **Total** | **52** | **100%** |
+
+---
+
+### 3. Summary by Feature Category
+
+| Category | Number of Features | Priority Focus |
+|----------|-------------------|----------------|
+| **Order Management** | 10 | P0 |
+| **Payment & Billing** | 6 | P0 |
+| **User Interface** | 8 | P1 |
+| **Reporting & Analytics** | 9 | P1 |
+| **Security & Backup** | 6 | P0 |
+| **Integration (POS, Inventory)** | 5 | P1 |
+| **Notification System** | 5 | P1 |
+| **Admin Management** | 3 | P1 |
+| **Total** | **52** | |
+
+---
+
+### 4. Summary by Stakeholder Request
+
+| Stakeholder Group | Number of Requests | Top Request |
+|-------------------|--------------------|-------------|
+| **Customer** | 12 | Menu with images, Easy payment |
+| **Kitchen** | 7 | Kitchen Display System |
+| **Cashier** | 7 | POS Integration |
+| **Waiter** | 6 | Food ready notification |
+| **Manager** | 20 | Web Admin Panel + Reports |
+| **Total** | **52** | |
+
+---
+
+### 5. Summary by Phase (Development Roadmap)
+
+| Phase | Focus | Features | Estimated Timeline |
+|-------|-------|----------|--------------------|
+| **Phase 1 (P0)** | Core ordering + Kitchen + Payment | 18 features | 4-6 weeks |
+| **Phase 2 (P1)** | Reporting + Integration + Notifications | 22 features | 6-8 weeks |
+| **Phase 3 (P2)** | Pre-order + Promotions + Rating | 12 features | 4-6 weeks |
+
+---
+
+### 6. Feature Count by ID Range
+
+| ID Range | Category | Count |
+|----------|----------|-------|
+| F1 - F12 | Buyer (Customer) | 12 |
+| K1 - K7 | Kitchen | 7 |
+| C1 - C7 | Cashier | 7 |
+| W1 - W6 | Waiter | 6 |
+| M1 - M20 | Manager | 20 |
+| **Total** | | **52** |
+
+---
+
+### 7. Cross-Feature Dependencies
+
+| Dependent Feature | Depends On | Reason |
+|-------------------|------------|--------|
+| F8 (Payment via Bot) | C1 (POS Integration) | Need POS to record payment |
+| F7 (Order Status) | K4 (Mark as Done) | Status updates from kitchen |
+| W1 (Food Ready Notification) | K4 (Mark as Done) | Trigger when kitchen marks done |
+| M4 (Best Selling Report) | All order data | Needs completed orders |
+| M3 (Inventory Integration) | K6 (Out of Stock) | Auto-update from kitchen |
+
+---
+
+### 8. Summary by Feature Type
+
+| Feature Type | Count | Examples |
+|--------------|-------|----------|
+| **Real-time Features** | 8 | KDS, Notifications, Order Tracking |
+| **Reporting Features** | 9 | Daily report, Best selling, Analytics |
+| **Integration Features** | 5 | POS, Inventory, Payment gateway |
+| **Security Features** | 5 | Encryption, 2FA, Audit Log, Auto Backup |
+| **UI/UX Features** | 12 | Menu with images, Cart, Language selection |
+| **Management Features** | 8 | Web Panel, User roles, Menu management |
+| **Communication Features** | 5 | Broadcast, Promotions, Call Waiter |
+
+---
+
+### 9. Top 10 Most Requested Features (by stakeholder mentions)
+
+| Rank | Feature | Mentioned By |
+|------|---------|--------------|
+| 1 | Kitchen Display System (KDS) | 5/5 Kitchen |
+| 2 | POS Integration | 5/5 Cashier |
+| 3 | Menu with Images | 5/5 Customer |
+| 4 | Web Admin Panel | 5/5 Manager |
+| 5 | Food Ready Notification | 4/5 Waiter |
+| 6 | Daily Report | 4/5 Cashier |
+| 7 | QR Code Scanning | 4/5 Customer |
+| 8 | Auto Backup | 4/5 Manager |
+| 9 | Call Waiter Button | 3/5 Customer, 3/5 Waiter |
+| 10 | Order Status Tracking | 3/5 Customer |
+
+---
+
+### 10. Summary by Team Responsibility
+
+| Team | Features to Build | Count |
+|------|-------------------|-------|
+| **Backend (Node.js)** | API, Database, Bot logic, Integrations | 30 |
+| **Frontend (React)** | Web Admin Panel, Dashboard | 10 |
+| **Telegram Bot** | Bot UI, Commands, Callbacks | 12 |
+| **DevOps** | Deployment, Backup, Monitoring | 5 |
+| **Security** | Encryption, 2FA, Audit Log | 5 |
+
+---
+
+### 11. Quick Reference: Feature ID to Stakeholder Map
+
+| Stakeholder | Feature IDs |
+|-------------|-------------|
+| Customer | F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12 |
+| Kitchen | K1, K2, K3, K4, K5, K6, K7 |
+| Cashier | C1, C2, C3, C4, C5, C6, C7 |
+| Waiter | W1, W2, W3, W4, W5, W6 |
+| Manager | M1, M2, M3, M4, M5, M6, M7, M8, M9, M10, M11, M12, M13, M14, M15, M16, M17, M18, M19, M20 |
+
+---
+
+### 12. Progress Tracking Table
+
+| Phase | Status | Features Completed | Target Date |
+|-------|--------|--------------------|-------------|
+| Phase 1 (P0) | 🟡 Not Started | 0/18 | Week 8 |
+| Phase 2 (P1) | ⚪ Pending | 0/22 | Week 14 |
+| Phase 3 (P2) | ⚪ Pending | 0/12 | Week 20 |
+
+---
+
+*End of Feature Summary - Last Updated: May 23rd, 2026*
 
 *End of Interview Data Document*
 
