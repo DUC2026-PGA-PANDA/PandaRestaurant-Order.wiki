@@ -1,4 +1,4 @@
-### Sofwawre Requirments Specification (SRS)
+# Sofwawre Requirments Specification (SRS)
 # Interview Data
 
 **Date:** May 23rd, 2026
