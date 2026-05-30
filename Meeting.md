@@ -50,19 +50,52 @@ Chanrey to create user personas (customer, cashier, kitchen, admin).
 
 # Meeting Minutes Log
 
-## Week 8: [Date] - Project Realignment
-* **Attending:** [Mengly], [Roth], [Net],[Phors],[Rey]
-* **Status:** Phase 2 Audit
-* **Decisions Made:**
-    1. Selected the [Scenario Name] mockup.
-    2. Reset the repository to remove leaked API keys.
-    3. Finalized Node.js as the backend language.
-* **Action Items:**
-    * [Name] to finish the Wiki setup.
-    * [Name] to link the first 3 Issues to the Project Board.
+## Week 8: May 30, 2026 - Project Realignment
 
----
-*(Add new entries at the top of this page every week)*.
+**Attending:** Mengly, Roth, Net, Phors, Rey
+
+**Status:** Phase 2 Audit
+
+### Discussion Summary
+
+The team reviewed the current progress of the Telegram Restaurant Ordering Bot project, evaluated the system architecture, and identified areas requiring adjustment before moving into the implementation phase.
+
+### Decisions Made
+
+1. Selected the Restaurant Ordering Bot mockup as the final system design.
+2. Reset the Git repository and removed exposed API keys and sensitive configuration files.
+3. Confirmed Node.js and Express.js as the backend technology stack.
+4. Approved the Enterprise Database Schema and ERD design.
+5. Agreed to use MySQL as the primary database management system.
+6. Established GitHub Wiki as the central project documentation platform.
+
+### Action Items
+
+| Team Member | Task                                       | Due Date     |
+| ----------- | ------------------------------------------ | ------------ |
+| Mengly      | Complete GitHub Wiki documentation         | Next Meeting |
+| Roth        | Create and organize GitHub Issues          | Next Meeting |
+| Net         | Design database tables and relationships   | Next Meeting |
+| Phors       | Prepare Telegram Bot integration structure | Next Meeting |
+| Rey         | Set up Project Board and link Issues       | Next Meeting |
+
+### Risks Identified
+
+* Delay in Telegram Bot API integration.
+* Potential database design changes after user testing.
+* Limited time available for integration and testing phases.
+
+### Next Meeting Objectives
+
+1. Review database implementation progress.
+2. Demonstrate Telegram Bot prototype.
+3. Validate API integration workflow.
+4. Review linked GitHub Issues and Project Board status.
+5. Assign development tasks for Phase 3.
+
+### Meeting Outcome
+
+The team agreed on the final project direction and development stack. Documentation, database design, and project management tasks were assigned to ensure readiness for implementation in the next sprint.
 
 # Meeting Minutes Log
 
