@@ -98,21 +98,30 @@ The team reviewed the current progress of the Telegram Restaurant Ordering Bot p
 The team agreed on the final project direction and development stack. Documentation, database design, and project management tasks were assigned to ensure readiness for implementation in the next sprint.
 
 # Meeting Minutes Log
-Week 9: [Date] - Project Realignment
-Attending: [Mengly], [Roth], [Net], [Phors], [Rey]
 
-Status: Phase 2 Audit
+## Week 9: [Date] - Project Realignment
 
-Decisions Made:
+- **Attending:** LY, ROTH, NET, PHROS, REY
+- **Status:** Phase 2 Audit
 
-Selected the [Scenario Name] mockup.
-Reset the repository to remove leaked API keys.
-Finalized Node.js as the backend language.
-Action Items:
+### Decisions Made:
 
-[Roth] to finish the Wiki setup.
+1. Selected the [Scenario Name] mockup.
+2. Reset the repository to remove leaked API keys.
+3. Finalized Node.js as the backend language.
 
-[Phors] to link the first 3 Issues to the Project Board.
+### Action Items:
+
+- **LY** to lead service layer implementation (`/services/paymentService.js`)
+- **ROTH** to implement async API call with 5000ms timeout
+- **NET** to add try/catch error handlers for graceful failure
+- **PHROS** to test exception scenarios and verify no crash
+- **REY** to finish the Wiki setup and link Issues to Project Board
+
+### Next Meeting:
+
+- **Date:** [Insert next meeting date]
+- **Agenda:** Review API integration progress and exception handling tests
 
 # Meeting Minutes Log
 
